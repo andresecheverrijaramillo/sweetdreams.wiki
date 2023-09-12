@@ -14,9 +14,9 @@ Sweet Dreams es una página desarrollada por un equipo de 2 personas, conformado
 ![image](https://github.com/andresecheverrijaramillo/sweetdreams/assets/68928481/cbfc6af4-d292-4c7f-b65b-86c03214a486)
 
 
-## ### 4.	Diagrama de arquitectura
+## 4.	Diagrama de arquitectura
 
-![image](https://github.com/andresecheverrijaramillo/sweetdreams/assets/68928481/463b535d-88b5-4361-9174-ca7d63c701f5)
+![image](https://github.com/andresecheverrijaramillo/sweetdreams/assets/68928481/66760a52-b826-4547-95fe-35c5558c11d5)
 
  
 https://lucid.app/lucidchart/e9bbbf97-64a3-4ddf-9ad0-9cf1708532f7/edit?viewport_loc=-175%2C36%2C2164%2C1068%2C0_0&invitationId=inv_bec91eaf-0c1c-4e6b-a94f-eeb3929d8692
